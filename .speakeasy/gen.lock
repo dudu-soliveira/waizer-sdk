@@ -1,0 +1,645 @@
+lockVersion: 2.0.0
+id: 39bccea7-7b42-44e0-be27-8dfcbf3fb9bb
+management:
+  docChecksum: 657674db3f026a5cd9722962bb5b5bf7
+  docVersion: 1.0.0
+  speakeasyVersion: 1.684.0
+  generationVersion: 2.793.0
+  releaseVersion: 0.1.14
+  configChecksum: 33161e741e34cc821f2bbfb524e95fff
+persistentEdits:
+  generation_id: 3b2bf505-86ba-4d9a-b9fb-100e3775a71d
+  pristine_commit_hash: 85232426446af8acb256852e8a128fb49a8f6f87
+  pristine_tree_hash: af90d8436c7513394c872da598166da10d7e7825
+features:
+  typescript:
+    additionalDependencies: 0.1.0
+    constsAndDefaults: 0.1.12
+    core: 3.26.19
+    defaultEnabledRetries: 0.1.0
+    devContainers: 2.90.1
+    enumUnions: 0.1.0
+    envVarSecurityUsage: 0.1.2
+    globalSecurity: 2.82.14
+    globalSecurityCallbacks: 0.1.0
+    globalSecurityFlattening: 0.1.0
+    globalServerURLs: 2.83.0
+    methodArguments: 0.1.2
+    nameOverrides: 2.81.2
+    nullables: 0.1.1
+    responseFormat: 0.2.3
+    retries: 2.83.0
+    sdkHooks: 0.4.0
+trackedFiles:
+  .devcontainer/README.md:
+    id: b170c0f184ac
+    last_write_checksum: sha1:b6564d2a7c8ae764fff6d1b4666dcd787210a000
+    pristine_git_object: cdef18c30e383534a868742e1b9148f2670606f9
+  .devcontainer/devcontainer.json:
+    id: b34062a34eb1
+    last_write_checksum: sha1:d0b15193202c961e7d1875864ddb15f9d17c84dd
+    pristine_git_object: 4d560dd5f40afaf10d96eb75b1f02cd48bbd640c
+  .devcontainer/setup.sh:
+    id: 5f1dfbfeb8eb
+    last_write_checksum: sha1:fa6486e399f0d9039fc90678fefcbd38f1ea123c
+    pristine_git_object: 7dac4ac4dc3c30443e30144c7673ae954545f1f3
+  .gitattributes:
+    id: 24139dae6567
+    last_write_checksum: sha1:26d16d8297b104945139da8c25bd38feeaad3e25
+    pristine_git_object: 113eead5093c17d43a46159132885318f281a68a
+  .npmignore:
+    id: aa70c1f807c3
+    last_write_checksum: sha1:3d5eb92f81539175db1ff0280e0aefbdd701f200
+    pristine_git_object: cf98a6bf092538eb10ff0edc915102682ce9a6e6
+  FUNCTIONS.md:
+    id: 21b9df02aaeb
+    last_write_checksum: sha1:0f96e35ed9ddb742ea738ade14036aad5294e94b
+    pristine_git_object: 82fff7c4c23c1c37bf9e887ea1d6f0cbb4281843
+  RUNTIMES.md:
+    id: 620c490847b6
+    last_write_checksum: sha1:e45b854f02c357cbcfdb8c3663000e8339e16505
+    pristine_git_object: 27731c3b5ace66bedc454ed5acbe15075aacd3dc
+  USAGE.md:
+    id: 3aed33ce6e6f
+    last_write_checksum: sha1:7dcaa333faa0186241a5bae4c8e18f3e323cf19f
+    pristine_git_object: e2a3381a9963007e22e565c916b6ad0b29466ef8
+  docs/lib/utils/retryconfig.md:
+    id: 0ce9707cb848
+    last_write_checksum: sha1:bc4454e196fcd219f5a78da690375a884f5ed07b
+    pristine_git_object: 08f95f4552349360b2c0b01802aa71ec3a55d2c2
+  docs/models/direction.md:
+    id: 5c2dbb7995cb
+    last_write_checksum: sha1:d2f28310f2815f7d7ec637900aa2a69e5bbbdf4c
+    pristine_git_object: 45ed5dbbd31c2fda3aa9b5203f39628b2f911a10
+  docs/models/errors/badrequesterror.md:
+    id: e455aebb4452
+    last_write_checksum: sha1:254afc402c66773b8d5b262ba0f24762b5f0b289
+    pristine_git_object: 4b6a2c6b3ce5dc264f62d3d1a0ce4f92decc2dae
+  docs/models/errors/conflicterror.md:
+    id: 6603f6b5bf79
+    last_write_checksum: sha1:9c37dafa19b85004aadb85ea154f4f6a69f1bb6e
+    pristine_git_object: 2e175d07c0947631f1554078dd775a518bacca52
+  docs/models/errors/internalservererror.md:
+    id: 7fac1ae84198
+    last_write_checksum: sha1:bcb42726f9b67257ab6210bb1cab96a128504cd4
+    pristine_git_object: 3fbf48751cdef18a922dc669e0f43cf25e10d774
+  docs/models/errors/notfounderror.md:
+    id: e6e9f31b7b5e
+    last_write_checksum: sha1:a338bcfe08ff0e20ca03a860f53d26c499b8b646
+    pristine_git_object: b1d06f7891794cd4e923b9cb33f2289a386eed96
+  docs/models/errors/toomanyrequestserror.md:
+    id: be575070a09d
+    last_write_checksum: sha1:f0f8385a981a6d87d1f1b0d05ba12469b93e9c0d
+    pristine_git_object: 7e1273728c8083b8f13f957ad11d2b934d1a184a
+  docs/models/errors/unauthorizederror.md:
+    id: 391e1ff1a10f
+    last_write_checksum: sha1:2b96e69db74df069241148e037a4004beaf6d0dc
+    pristine_git_object: 295509ad808705ce0a292e346cee67ed9bc5fd8b
+  docs/models/job.md:
+    id: 84e3a984fb8e
+    last_write_checksum: sha1:5d7943831c64ef2dd61aad819904cdc60623b6c7
+    pristine_git_object: e3922259c9f8f7ceb6790d36b231f649d48a4d93
+  docs/models/metadata.md:
+    id: ad63dba5a4f8
+    last_write_checksum: sha1:000e5788d1140138c5d26183116cfda77921de9d
+    pristine_git_object: 939bae039a1b294ee5d26367e4adaa846c2da123
+  docs/models/operations/addusertoorganizationrequest.md:
+    id: f94427f8ed2a
+    last_write_checksum: sha1:5ef2659b4c866814950466c4141250a9dd075315
+    pristine_git_object: 89f106f91b2b75862b618d4fcb0eb2b628d29e49
+  docs/models/operations/addusertoorganizationresponse.md:
+    id: e6e94989746a
+    last_write_checksum: sha1:f3b72503d2e420f76edda33cdd3482ea6686b2ee
+    pristine_git_object: 8161f5ff8b69f4fda2d9ef6f29636114b3c6b011
+  docs/models/operations/addusertoorganizationrole.md:
+    id: 33e67a8d4fa8
+    last_write_checksum: sha1:96dc3f6a6e52bac02b4d7368a1764d9bd8ae35b9
+    pristine_git_object: 10169eaadcf883dd953faff15432eb75b764cfbb
+  docs/models/operations/createjobrequest.md:
+    id: 31aef800e0a8
+    last_write_checksum: sha1:2208e72b9385a9080d4259be1bddd7d07bcb9d68
+    pristine_git_object: ececf5f00d644998e267782a196208ced5e58d16
+  docs/models/operations/createjobresponse.md:
+    id: 1051c0f060ee
+    last_write_checksum: sha1:dd23938b408f5ea0a1516c02ff6ff0b89db37504
+    pristine_git_object: 260b78a3b3a7d6180becbf4cb8ef7517efb9cbc2
+  docs/models/operations/getjobrequest.md:
+    id: 5cca1ba5ce0c
+    last_write_checksum: sha1:7e340b1cf5afe0e81ad6f4b7da3452dd400aaa54
+    pristine_git_object: a39a7e5f2be058a464255fe4620c8bc4d9efeb71
+  docs/models/operations/getuserbyemailrequest.md:
+    id: c583de20e7a3
+    last_write_checksum: sha1:f9a52441a108bf940e2d2082f0ce2eca248cab7f
+    pristine_git_object: 0ebea0c668332ba1e50d92540fc212bdc70a9dfe
+  docs/models/operations/postmessagesrequest.md:
+    id: 8a30f005aa49
+    last_write_checksum: sha1:746c1e7c1b74e1634058ff8c59c910edff5bafaf
+    pristine_git_object: 71f8eccf0ebd00857e702929e8f7e97006c41e1b
+  docs/models/operations/postmessagesresponse.md:
+    id: 3705e4e35309
+    last_write_checksum: sha1:c090309d1c79676a208fa0983b307e1e877a636d
+    pristine_git_object: ce293e00819669eb8574531bdf38b7e42a75c3ff
+  docs/models/operations/removeuserfromorganizationrequest.md:
+    id: a67b8b377fb1
+    last_write_checksum: sha1:b373db7e5385149dc21d13face5f8fce7f217459
+    pristine_git_object: c85b6eff95ec17e094f77ca509a64c4bf46b2fce
+  docs/models/operations/updateuserrolerequest.md:
+    id: 6845b4ad9898
+    last_write_checksum: sha1:74bf493276daa13416d7d6030a412a4fdca3a3e4
+    pristine_git_object: 137c67865b2f366a9fbd88a19ddb24d3f503f3a4
+  docs/models/operations/updateuserrolerequestbody.md:
+    id: 49096a76f465
+    last_write_checksum: sha1:d2590fb3972149372c1915b6ed5a5183573272d3
+    pristine_git_object: e82387c1fb8c85e3025efaf81c563cb08afda60b
+  docs/models/operations/updateuserrolerole.md:
+    id: e8096bd6a090
+    last_write_checksum: sha1:8e22bf7f3617cd942e5fac27940f179b73d21b50
+    pristine_git_object: 462c37ce280200cbb8ccf8b7e4c43c6e38a78f50
+  docs/models/role.md:
+    id: b694540a5b1e
+    last_write_checksum: sha1:4d0b2663cba5874d0e877cab46223d0418207e61
+    pristine_git_object: 6e7b406cc7bfa96224a2e6686a418dcf550600b5
+  docs/models/security.md:
+    id: 452e4d4eb67a
+    last_write_checksum: sha1:d5c45f8e2e8468c08c2b0cbdf62bcd990d701640
+    pristine_git_object: ce3e68075d5b1f91db381afa31400737204d6f07
+  docs/models/status.md:
+    id: 959cd204aadf
+    last_write_checksum: sha1:a8ea8994dd47e9e3ea53818ef5cfb839f00f7f34
+    pristine_git_object: 8cf5e11d05a4c7ee2f044be15540a5b04ec6bb40
+  docs/models/user.md:
+    id: 8306f1e41187
+    last_write_checksum: sha1:49b93381542bc4c33ff7c8ad31c4f3f80ef0f0c0
+    pristine_git_object: e682d0652fce9161740b31677b3ec004b0faca2e
+  docs/models/wcfmessage.md:
+    id: 7ae8726ed1d3
+    last_write_checksum: sha1:a6622a626c4adc9a2f54bfdddf4f2864e059caca
+    pristine_git_object: 03910c0bb57a72681d1bb5dd83a3445908d89ea9
+  docs/sdks/jobs/README.md:
+    id: 7371cdc8b89a
+    last_write_checksum: sha1:a9b0fa98d80e0d2f15258dd4693c12aa7e753052
+    pristine_git_object: b71d5caf3c0e2c94483dbcd6e0da413fec71eaf9
+  docs/sdks/messages/README.md:
+    id: 3f1f6d38fc33
+    last_write_checksum: sha1:59766a711275b8b22be48ef161c0a5c8fffbf4f2
+    pristine_git_object: b69ae8042e1bb9a4b0b782d997c5f7b8459906d3
+  docs/sdks/users/README.md:
+    id: 5d80027045fe
+    last_write_checksum: sha1:ffa8c83232a55d64b7e40294909e7a0f6ebbac8c
+    pristine_git_object: 22cee36bad20cac4b3a234f2f39d64c85e41cb10
+  eslint.config.mjs:
+    id: 461c8d07f6da
+    last_write_checksum: sha1:9398f326377fe47f67af2df6eb6370750c0790b4
+    pristine_git_object: 67bccfec985be20a00970d90155752832dd47135
+  examples/.env.template:
+    id: 52cbe5afed92
+    last_write_checksum: sha1:6e78e43627ee02ec8d439c8d920c73e16a6713b7
+    pristine_git_object: 39f21eb5e0d1e1db5bf3272e7ded2cfec3d5f19b
+  examples/README.md:
+    id: 9d0f69d6e677
+    last_write_checksum: sha1:c0fbdcaefeaa5cbc06a9b4e42610f0a783689231
+    pristine_git_object: 70a9a9c63f052055ca9c445bc306772649ac0297
+  examples/messagesPost.example.ts:
+    id: c591b40e2a28
+    last_write_checksum: sha1:c551f9b85b5f62c3c50b9f06e4bf0419f6c5c601
+    pristine_git_object: f76b6a4368e9499fab4605892e8c732001fa808a
+  examples/package.json:
+    id: c1d7b0ec8e7e
+    last_write_checksum: sha1:f560e52c843f0cb1e57a2bd7233f0a27b8297dd5
+    pristine_git_object: 34c0fd61951289401b544873e869fcae5487281c
+  jsr.json:
+    id: 7f6ab7767282
+    last_write_checksum: sha1:9a1661350765f9008d5b71e37931c6be66820dfd
+    pristine_git_object: 26f05ed654d6a7bcc4d2a8d9f7567404e3822074
+  package.json:
+    id: 7030d0b2f71b
+    last_write_checksum: sha1:48e07b4ae244d7ecdac0804997ed7f602cd257c8
+    pristine_git_object: 2639709f6ffe092053b6c2e212226c526a799ddc
+  src/core.ts:
+    id: f431fdbcd144
+    last_write_checksum: sha1:c889fdcb010922206fe742b98af34ee0bbfeae92
+    pristine_git_object: 06aeae51d8dce0eded6808755710b49cf9d411fe
+  src/funcs/jobsCreate.ts:
+    id: 5c27fbfbb1d3
+    last_write_checksum: sha1:a8b2e46f965c5b7360befd530c4156f5fd596f88
+    pristine_git_object: c9cd4a4bce4e95824d19076af9ac7f4b2458fb24
+  src/funcs/jobsGet.ts:
+    id: 3ee00c4fc93f
+    last_write_checksum: sha1:948c6f88e1af82ce0d960ad98a9dbd931c86ed21
+    pristine_git_object: 4f7ee5130a512533fdaf35bde0b5ba49e57f2dbe
+  src/funcs/messagesPost.ts:
+    id: 688462e0aa95
+    last_write_checksum: sha1:6cc013dd1ebdccb11bcf150591bdff2521fb1bbd
+    pristine_git_object: 7b3a6b0c847052a54c339c6dcd6a3931d7122feb
+  src/funcs/usersAdd.ts:
+    id: a77fd2424d4b
+    last_write_checksum: sha1:02a44696e82e089dc1ae5189e860563302d58a19
+    pristine_git_object: a91f76a1d908cf03e4f5c06e5eb97179875c3bb7
+  src/funcs/usersDelete.ts:
+    id: e6eeab86a549
+    last_write_checksum: sha1:f1a71a60ad58a66bdab718eed3fd6b836e827a96
+    pristine_git_object: 1a62f7542b71d96c8a983f04089c7306edcc3786
+  src/funcs/usersGetByEmail.ts:
+    id: ec3605f96bdd
+    last_write_checksum: sha1:17ba813558213ee1094b49c84c17ea7ce941b4f7
+    pristine_git_object: e3c4ea8539dee695645a46a9571654977b7c5ed1
+  src/funcs/usersList.ts:
+    id: 1c6cb4635879
+    last_write_checksum: sha1:cb8f4f3acf320dddec61a3d5147cee3cb47680c4
+    pristine_git_object: 1f8b08b525bc7730128213849aa9f7f1eec15e57
+  src/funcs/usersUpdateRole.ts:
+    id: bb82aa0932d7
+    last_write_checksum: sha1:6adfd56f0429d73ae511c95506a4e306b853cd25
+    pristine_git_object: d2b647455b3c21654e6162d018e1425254eaf15f
+  src/hooks/hooks.ts:
+    id: a2463fc6f69b
+    last_write_checksum: sha1:7dd975bbcc46a32dd394f86a4652b74ecc70d874
+    pristine_git_object: 7ed9e0445ac189e0f90687c6ef602212702bde90
+  src/hooks/index.ts:
+    id: 5f2dab62b520
+    last_write_checksum: sha1:1a11c073a6cd792932218e1d4ed36b8567bad8ef
+    pristine_git_object: f60ec7acd76141a71d78008c5a362eb0236d8335
+  src/hooks/types.ts:
+    id: 2a02d86ec24f
+    last_write_checksum: sha1:27a3444c4839bec58ae89820fd8c2483edafc3f4
+    pristine_git_object: 9c36bf01332084f735909a71036c3544cc4c7e3a
+  src/index.ts:
+    id: c5fb850250c7
+    last_write_checksum: sha1:35c9cde3ae14b18b3f893a1afe8b6c44f8760f24
+    pristine_git_object: dbcba164a0082e3bb8c43cf21fa7f8ffb9d35dfc
+  src/lib/base64.ts:
+    id: "598522066688"
+    last_write_checksum: sha1:8c94164f2f78e6041c853186fa01f659591f5913
+    pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
+  src/lib/config.ts:
+    id: 320761608fb3
+    last_write_checksum: sha1:223c95041807ebdf17c2ade4931d87529b4bd9a4
+    pristine_git_object: 1a59ee2cb98d6533952eacb93b0283bfc12be0c1
+  src/lib/dlv.ts:
+    id: b1988214835a
+    last_write_checksum: sha1:1dd3e3fbb4550c4bf31f5ef997faff355d6f3250
+    pristine_git_object: e81091f5e536f82739f71379b1fddc2d147c49e2
+  src/lib/encodings.ts:
+    id: 3bd8ead98afd
+    last_write_checksum: sha1:7b206b995d985c9c1c89856a23346cf87c22d374
+    pristine_git_object: 25d1d8032a69f56da1ac1df00a48ecf73457a1ef
+  src/lib/env.ts:
+    id: c52972a3b198
+    last_write_checksum: sha1:9ad88603bdeac711a0d2c10f7ff52682fdd87cab
+    pristine_git_object: 394097041efeb067f0a133558a8106da2fc79de3
+  src/lib/files.ts:
+    id: e5efa54fcb95
+    last_write_checksum: sha1:d0f325f445b8d22e7d73baf052c585ec2dd24841
+    pristine_git_object: 0344cd046d033f9e8a55de02f7935c5cec5dc30b
+  src/lib/http.ts:
+    id: 63a80782d37e
+    last_write_checksum: sha1:797cbf16d3c7c4d62d3ba0eedb08617524938457
+    pristine_git_object: 13cf1fd7894a89f727b8d2db2ad24313a94f68c7
+  src/lib/is-plain-object.ts:
+    id: b9862591096a
+    last_write_checksum: sha1:df687f25a9590b6fd95d39df41a652ae3fd4e517
+    pristine_git_object: 61070d3d7c7e5e95b1ed7e7ea21869eb0767db77
+  src/lib/logger.ts:
+    id: 7ee7741a02bf
+    last_write_checksum: sha1:0ec9d3a2a34c362746b767e4f9a746c055d57a7b
+    pristine_git_object: d181f2937d4128afbe9b0327e0f81d1fa9c877b7
+  src/lib/matchers.ts:
+    id: d54b2253b719
+    last_write_checksum: sha1:95f396c18949c17653997d44803ef0ffc2250739
+    pristine_git_object: cdcb864edbe130053706e8425165b95a191cc072
+  src/lib/primitives.ts:
+    id: 74859f750b28
+    last_write_checksum: sha1:987869fc54790b9c22e9182099103d6aa7c67016
+    pristine_git_object: d21f1dc49affa4e6d324bdd60811b470fdfa7eb6
+  src/lib/retries.ts:
+    id: b24a69d15639
+    last_write_checksum: sha1:f3da74dffcbe2756c69393f8600205aa1dc06e68
+    pristine_git_object: e3ce9aba72150fc3c18f3105d39b21aba809377b
+  src/lib/schemas.ts:
+    id: deb4b531fae1
+    last_write_checksum: sha1:76a0aeecc3bf758e5a7592960c2722687cf55af1
+    pristine_git_object: 61d7649b3d804f5c3ce4b2e3f7cc7ab8d087c4e1
+  src/lib/sdks.ts:
+    id: 8a6d91f1218d
+    last_write_checksum: sha1:55cc751b1a236842acf40634fd7dafce63ce18de
+    pristine_git_object: 96159b67b62dd4095b27f75f9a0a6c1108125028
+  src/lib/security.ts:
+    id: 0502afa7922e
+    last_write_checksum: sha1:910205ce2871a8578cf3bbfc51bf350161e73fe5
+    pristine_git_object: f9ae13eb52f5dec1217b299e0e3eb93e08184e46
+  src/lib/url.ts:
+    id: b0057e24ed76
+    last_write_checksum: sha1:d124050c7e755c0cce233b9e029afb584ff65201
+    pristine_git_object: f3a8de6c021de59c991707946cd294596cae954d
+  src/models/errors/httpclienterrors.ts:
+    id: 6948de76af99
+    last_write_checksum: sha1:994ced121c54fecd0af038ccfb7855fbfd3868ec
+    pristine_git_object: b34f612124c797c2a1106b9735708f679a90b74f
+  src/models/errors/index.ts:
+    id: c4e22507cb83
+    last_write_checksum: sha1:4015304c60c84e278cd44009bfdfba497f88a94c
+    pristine_git_object: 7ddf49a2f5869dda8a8d18a7048c4f7288b80ab1
+  src/models/errors/postmessages.ts:
+    id: 1db7794322c0
+    last_write_checksum: sha1:faa8252d3400e3e3745a19350e52a01e6b8d1ba7
+    pristine_git_object: d04680cf9e1366dbd40921c3b61c60cb370f3ae3
+  src/models/errors/responsevalidationerror.ts:
+    id: 88ff98a41be9
+    last_write_checksum: sha1:caff88db5e17ccbc58120680515fdcf6cb01e39f
+    pristine_git_object: 9437436e92c2d529d4a0d6422f2356bc3a2668b7
+  src/models/errors/sdkvalidationerror.ts:
+    id: fb6b2b49c445
+    last_write_checksum: sha1:92771987c251f02fd86cfd824a3be709cd3c2837
+    pristine_git_object: db00022e05d55600252f401eb0e6ab46278e0b07
+  src/models/errors/waizerdefaulterror.ts:
+    id: 64d7e911081b
+    last_write_checksum: sha1:a4c5d1435edd1498707a538e017f0bf5808c6332
+    pristine_git_object: 2c073b5105fc12aa7965672f6a6a2f963f2c896e
+  src/models/errors/waizererror.ts:
+    id: 178b57edcb45
+    last_write_checksum: sha1:aa43ebc4b5f36ce6b8c7a882b07f5650c8570a61
+    pristine_git_object: 6867a4d49edfc52eaad2485e0e45baef93f393e8
+  src/models/index.ts:
+    id: f93644b0f37e
+    last_write_checksum: sha1:5be5f740b9bf12270269fd237f2e98a083a62b32
+    pristine_git_object: b5502a28411ad66f3f5fa109105204b700441894
+  src/models/job.ts:
+    id: a465d91f26ca
+    last_write_checksum: sha1:154bd050de22b8badf4526eed012f0fff8b1cf6c
+    pristine_git_object: f865ed03e071975ac50455e108c032f46345a02e
+  src/models/operations/addusertoorganization.ts:
+    id: c311bd07dad6
+    last_write_checksum: sha1:7ab64cfa02238c7d17bf65238f3128c2f25d2b69
+    pristine_git_object: a4ceb9a4e685d42b8ffe369a4896a496186b7d0d
+  src/models/operations/createjob.ts:
+    id: 6d0106ad1eb6
+    last_write_checksum: sha1:d24e07a8728ceabe5cc22b27e1652749debe49cf
+    pristine_git_object: 5d69fee51bc48aa60e7a70058ffaca4aa382529d
+  src/models/operations/getjob.ts:
+    id: 6b2ade2503bd
+    last_write_checksum: sha1:f13b1dc071626d78d385cfe01a69cec94ac3eb6f
+    pristine_git_object: 2c3d07164dafee90114bd150d572f409390413f8
+  src/models/operations/getuserbyemail.ts:
+    id: 2550752dba61
+    last_write_checksum: sha1:cb4e8399a5694c797a4282d8fffa5ec8cd22cd98
+    pristine_git_object: 348164b91f01f367751a55ffb5d9751baf7f3aa0
+  src/models/operations/index.ts:
+    id: 0d9ffaf774d2
+    last_write_checksum: sha1:e17550dc4acaeb3684851ef95bbd78d34114f8fa
+    pristine_git_object: 51efcd48bb79f6e40b9a58577a0129a039fcd377
+  src/models/operations/postmessages.ts:
+    id: a16d5337f715
+    last_write_checksum: sha1:7543af8bafa71cba3e8c770e829842d5d2c2fad3
+    pristine_git_object: fb7ec3fc50bbae411f4d3c689011f143e5e246e6
+  src/models/operations/removeuserfromorganization.ts:
+    id: d86157f04430
+    last_write_checksum: sha1:63d67ca2f5e30cf4e624613ba802e8ec858cd2f6
+    pristine_git_object: 130203f2e9b867288c740c62fb7471555451a9e3
+  src/models/operations/updateuserrole.ts:
+    id: 25d1c38ef7ed
+    last_write_checksum: sha1:2796e88bde9b8f5b4fe21b5cc9da1f568b468bc3
+    pristine_git_object: 9de20cd6a28a779df2a9418acd1f932786b4e9cd
+  src/models/security.ts:
+    id: d90c6c784ca5
+    last_write_checksum: sha1:dedac43ca377d475ee6edf13ddb33722f4167354
+    pristine_git_object: 7b10b3dc5157abf7dcbb600d700f0f853746adf3
+  src/models/user.ts:
+    id: 30400d1cf3c2
+    last_write_checksum: sha1:990b8bfc96ac22ae746efc4545158cd7bee0d706
+    pristine_git_object: d46080ab395e796354400afd782c8e124d5d59fc
+  src/models/wcfmessage.ts:
+    id: a3a9aa6c964a
+    last_write_checksum: sha1:e4660bf562915c348746cda1ba91cac4276ac329
+    pristine_git_object: 54b2b8fdce98562c2d077cb1b29e8a78fef621a7
+  src/sdk/index.ts:
+    id: a857902a703f
+    last_write_checksum: sha1:ed6d64f2a6135349aa8498b8d8cff9ba85c7fb8f
+    pristine_git_object: ecac2264817bb369ff2dbf0f0e9029807e67ff77
+  src/sdk/jobs.ts:
+    id: ed817c4ea3a4
+    last_write_checksum: sha1:e6884ec79cb801941991bfd31bd7e75a156ac1ff
+    pristine_git_object: a2f552a41c31f2226382782c9af152920e21df1b
+  src/sdk/messages.ts:
+    id: 89df5fa2bb12
+    last_write_checksum: sha1:64e4e2df7b9df72980d754610cf47c2429795aa8
+    pristine_git_object: dd2296e531057ce4c857b38615aef616deff54e9
+  src/sdk/sdk.ts:
+    id: 784571af2f69
+    last_write_checksum: sha1:c375841e43c11cb374e7589f53cf2d70e90130d9
+    pristine_git_object: cb4031ba4ec4cbddcdb79d8397eb56712c9dab4d
+  src/sdk/users.ts:
+    id: 2df5828eed03
+    last_write_checksum: sha1:14164f0b84d3ae168acf5cd5f98889ee96485893
+    pristine_git_object: 51ecc067033aa170a529381bc66372b4ad2e85d0
+  src/types/async.ts:
+    id: fac8da972f86
+    last_write_checksum: sha1:3ff07b3feaf390ec1aeb18ff938e139c6c4a9585
+    pristine_git_object: 689dba5de50e8769e5f3bb913e3f42a146d15bc1
+  src/types/blobs.ts:
+    id: f8ab9b326c86
+    last_write_checksum: sha1:fd681458b532138913c372b05b3e16407abaa7a1
+    pristine_git_object: 3deb988d444f7d202eda723492d7c1d76c5c208d
+  src/types/constdatetime.ts:
+    id: 0f7b6f513917
+    last_write_checksum: sha1:ce05316b31b373401875d5e962d63d2422e09cf2
+    pristine_git_object: 586ee46aa2273cdf680bb542b4ef5dd953a48a08
+  src/types/defaultToZeroValue.ts:
+    id: d54b3d6e7bdd
+    last_write_checksum: sha1:2820c0bc8e71d475e79cc6b6947ca18d93f6310c
+    pristine_git_object: c4cad53db08687649a55c711c4f4b3a29f7b7d24
+  src/types/enums.ts:
+    id: 4d03ddfe5100
+    last_write_checksum: sha1:d7d0ffad0c128a11c5feb1f0ae8f3b507ee03c14
+    pristine_git_object: a523bdde4b5b8144cf26414e32fc2319f2c466fa
+  src/types/fp.ts:
+    id: ae9f0fb8aab6
+    last_write_checksum: sha1:d24994d58f37a1ca106847fcc6d2e976c6f1c093
+    pristine_git_object: ccbe51eac69dfb0da5131f14fd753c4b47c1d527
+  src/types/index.ts:
+    id: cd7a0a5ed005
+    last_write_checksum: sha1:ad30d87d2039f717846a280af3a6c3a0b1ade14e
+    pristine_git_object: c7901b64009092dcc3cf4e00ff1e4866a7342a2c
+  src/types/operations.ts:
+    id: 314da01dca47
+    last_write_checksum: sha1:c49e724cfb1259296381cb57bc0fcdd2eae45865
+    pristine_git_object: beb81e10f0b9eee2ed398a853fe6f737b743f818
+  src/types/primitives.ts:
+    id: 0cd7f4ac625d
+    last_write_checksum: sha1:aebf5262b955ff3ca644803a7f5389910514bb44
+    pristine_git_object: 1b248806bc8ee9bf7cb0a703868f8c59da746096
+  src/types/rfcdate.ts:
+    id: 9eb64906dcd6
+    last_write_checksum: sha1:8e5f382e02fe21c2f2e24deb1b7bbf8cddd3dd16
+    pristine_git_object: c79b3f53a3dd922aa2ace5a4191c8652cf9a8e89
+  src/types/smartUnion.ts:
+    id: b65a1bd4c0e9
+    last_write_checksum: sha1:d6c9754e1231a36cffe46c384849be413d5e2a72
+    pristine_git_object: 266e39ba2e58c1b8eba39834612ca34c36e186a8
+  src/types/streams.ts:
+    id: f99be9c4bf14
+    last_write_checksum: sha1:cc9ced2dd34a76c3a1bd7784ccda1cc3b37ab9a9
+    pristine_git_object: a0163e7a99cea88f21d0ad4ce3af1c720180ee20
+  src/types/unrecognized.ts:
+    id: 476605c40716
+    last_write_checksum: sha1:d33ac686528492f4cdc0dbf81ed343b4afe020fe
+    pristine_git_object: b7a2a13f3dff50663429df24ae2f55b647ff1084
+  tsconfig.json:
+    id: 61ebb9fd6e8c
+    last_write_checksum: sha1:c3ec7996536cdb9a54319e7d1eb3b199b733d34c
+    pristine_git_object: 0ccdbe286a8780e06a469a9eb7e2fb95322fd507
+examples:
+  postMessages:
+    speakeasy-default-post-messages:
+      parameters:
+        path:
+          projectId: "cmk4s"
+      requestBody:
+        application/json: [{"threadId": "9831d5c5-f6e2-48fe-bb48-095dd1fb536e", "type": "text/plain", "direction": "SENT", "content": "My name is John Doe. How can I assist you?", "agentId": "support@waizer.ai", "timestamp": "2025-09-10T10:39:44.000Z", "metadata": {"error": "Failed to deliver message due to network error.", "humanAssigneeId": "john.doe@waizer.ai"}}]
+      responses:
+        "201":
+          application/json: {"message": "Messages ingested successfully", "count": 42}
+        "400":
+          application/json: {"error": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "404":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getJob:
+    speakeasy-default-get-job:
+      parameters:
+        path:
+          projectId: "cmk4s"
+        query:
+          jobId: "aeb76972-ebf7-47ee-89a3-57ae5b8bf0f0"
+      responses:
+        "200":
+          application/json: {"id": "aeb76972-ebf7-47ee-89a3-57ae5b8bf0f0", "status": "pending", "progress": 0, "startedAt": "2026-01-01T00:00:00Z", "error": null}
+        "400":
+          application/json: {"error": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "404":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  createJob:
+    speakeasy-default-create-job:
+      parameters:
+        path:
+          projectId: "cmk4s"
+      responses:
+        "200":
+          application/json: {"jobId": "aeb76972-ebf7-47ee-89a3-57ae5b8bf0f0"}
+        "401":
+          application/json: {"error": "<value>"}
+        "404":
+          application/json: {"error": "<value>"}
+        "429":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getCompanyUsers:
+    speakeasy-default-get-company-users:
+      responses:
+        "200":
+          application/json: [{"id": "cmk46vbto00002a6g3gzx6l0", "name": "John Doe", "email": "johndoe@example.com", "photoUri": null, "role": "member", "createdAt": "2025-11-25T07:20:37Z"}]
+        "401":
+          application/json: {"error": "<value>"}
+  addUserToCompany:
+    speakeasy-default-add-user-to-company:
+      requestBody:
+        application/json: {"email": "johndoe@example.com", "role": "member"}
+      responses:
+        "201":
+          application/json: {"userId": "cmk46vbto00002a6g3gzx6l0"}
+        "400":
+          application/json: {"error": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "409":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  updateUserRole:
+    speakeasy-default-update-user-role:
+      parameters:
+        path:
+          userId: "cmk46vbto00002a6g3gzx6l0"
+      requestBody:
+        application/json: {"role": "member"}
+      responses:
+        "400":
+          application/json: {"error": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "404":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  removeUserFromCompany:
+    speakeasy-default-remove-user-from-company:
+      parameters:
+        path:
+          userId: "cmk46vbto00002a6g3gzx6l0"
+      responses:
+        "400":
+          application/json: {"error": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "404":
+          application/json: {"error": "<value>"}
+  getUserByEmail:
+    speakeasy-default-get-user-by-email:
+      parameters:
+        path:
+          email: "johndoe@example.com"
+      responses:
+        "200":
+          application/json: {"id": "cmk46vbto00002a6g3gzx6l0", "name": "John Doe", "email": "johndoe@example.com", "photoUri": "https://timely-lay.info/", "role": "member", "createdAt": "2025-11-25T07:20:37Z"}
+        "401":
+          application/json: {"error": "<value>"}
+        "404":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  getOrganizationUsers:
+    speakeasy-default-get-organization-users:
+      responses:
+        "200":
+          application/json: [{"id": "cmk46vbto00002a6g3gzx6l0", "name": "John Doe", "email": "johndoe@example.com", "photoUri": "https://inborn-mortise.net", "role": "member", "createdAt": "2025-11-25T07:20:37Z"}]
+        "401":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  addUserToOrganization:
+    speakeasy-default-add-user-to-organization:
+      requestBody:
+        application/json: {"email": "johndoe@example.com", "role": "member"}
+      responses:
+        "201":
+          application/json: {"userId": "cmk46vbto00002a6g3gzx6l0"}
+        "400":
+          application/json: {"error": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "409":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+  removeUserFromOrganization:
+    speakeasy-default-remove-user-from-organization:
+      parameters:
+        path:
+          userId: "cmk46vbto00002a6g3gzx6l0"
+      responses:
+        "400":
+          application/json: {"error": "<value>"}
+        "401":
+          application/json: {"error": "<value>"}
+        "404":
+          application/json: {"error": "<value>"}
+        "500":
+          application/json: {"error": "<value>"}
+examplesVersion: 1.0.2

@@ -1,0 +1,40 @@
+speakeasyVersion: 1.684.0
+sources:
+    Waizer Public API:
+        sourceNamespace: waizer-public-api
+        sourceRevisionDigest: sha256:2d4347a905250dff199dc99a4efa882a1bc6ffc21635e1f56d0a957ea8077380
+        sourceBlobDigest: sha256:d965d6b5cedabf6dfc78c4eaad0b54b8c97b05c6b8c2e0d1e2ca9eb5f3b42a76
+        tags:
+            - latest
+            - 1.0.0
+targets:
+    waizer:
+        source: Waizer Public API
+        sourceNamespace: waizer-public-api
+        sourceRevisionDigest: sha256:2d4347a905250dff199dc99a4efa882a1bc6ffc21635e1f56d0a957ea8077380
+        sourceBlobDigest: sha256:d965d6b5cedabf6dfc78c4eaad0b54b8c97b05c6b8c2e0d1e2ca9eb5f3b42a76
+        codeSamplesNamespace: waizer-public-api-typescript-code-samples
+        codeSamplesRevisionDigest: sha256:ea326684a13559652861affd68e85d690206e0163eee924d85f3b6ae81a926df
+workflow:
+    workflowVersion: 1.0.0
+    speakeasyVersion: latest
+    sources:
+        Waizer Public API:
+            inputs:
+                - location: ../lighthouse-sdk/packages/server/openapi.yaml
+            overlays:
+                - location: .speakeasy/code-samples.yaml
+            output: .speakeasy/out.openapi.yaml
+            registry:
+                location: registry.speakeasyapi.dev/waizer/sdk/waizer-public-api
+    targets:
+        waizer:
+            target: typescript
+            source: Waizer Public API
+            codeSamples:
+                output: .speakeasy/code-samples.yaml
+                registry:
+                    location: registry.speakeasyapi.dev/waizer/sdk/waizer-public-api-typescript-code-samples
+                labelOverride:
+                    fixedValue: Typescript (SDK)
+                blocking: false

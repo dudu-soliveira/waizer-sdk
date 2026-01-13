@@ -1,0 +1,189 @@
+overlay: 1.0.0
+info:
+  title: CodeSamples overlay for typescript target
+  version: 0.0.0
+actions:
+  - target: $["paths"]["/jobs/{projectId}"]["get"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              const result = await waizer.jobs.get({
+                projectId: "cmk4s",
+                jobId: "aeb76972-ebf7-47ee-89a3-57ae5b8bf0f0",
+              });
+
+              console.log(result);
+            }
+
+            run();
+  - target: $["paths"]["/jobs/{projectId}"]["post"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              const result = await waizer.jobs.create({
+                projectId: "cmk4s",
+              });
+
+              console.log(result);
+            }
+
+            run();
+  - target: $["paths"]["/messages/{projectId}"]["post"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              const result = await waizer.messages.post({
+                projectId: "cmk4s",
+                body: [
+                  {
+                    threadId: "9831d5c5-f6e2-48fe-bb48-095dd1fb536e",
+                    type: "text/plain",
+                    direction: "SENT",
+                    content: "My name is John Doe. How can I assist you?",
+                    agentId: "support@waizer.ai",
+                    timestamp: new Date("2025-09-10T10:39:44Z"),
+                    metadata: {
+                      error: "Failed to deliver message due to network error.",
+                      humanAssigneeId: "john.doe@waizer.ai",
+                    },
+                  },
+                ],
+              });
+
+              console.log(result);
+            }
+
+            run();
+  - target: $["paths"]["/users"]["get"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              const result = await waizer.users.list();
+
+              console.log(result);
+            }
+
+            run();
+  - target: $["paths"]["/users"]["post"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              const result = await waizer.users.add({
+                email: "johndoe@example.com",
+              });
+
+              console.log(result);
+            }
+
+            run();
+  - target: $["paths"]["/users/by-email/{email}"]["get"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              const result = await waizer.users.getByEmail({
+                email: "johndoe@example.com",
+              });
+
+              console.log(result);
+            }
+
+            run();
+  - target: $["paths"]["/users/{userId}"]["delete"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              await waizer.users.delete({
+                userId: "cmk46vbto00002a6g3gzx6l0",
+              });
+
+
+            }
+
+            run();
+  - target: $["paths"]["/users/{userId}"]["patch"]
+    update:
+      x-codeSamples:
+        - lang: typescript
+          label: Typescript (SDK)
+          source: |-
+            import { Waizer } from "@waizer/sdk";
+
+            const waizer = new Waizer({
+              apiKeyAuth: process.env["WAIZER_API_KEY_AUTH"] ?? "",
+            });
+
+            async function run() {
+              await waizer.users.updateRole({
+                userId: "cmk46vbto00002a6g3gzx6l0",
+                body: {
+                  role: "member",
+                },
+              });
+
+
+            }
+
+            run();
