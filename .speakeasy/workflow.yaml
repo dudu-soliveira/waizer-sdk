@@ -3,7 +3,7 @@ speakeasyVersion: latest
 sources:
     Waizer Public API:
         inputs:
-            - location: ../lighthouse-sdk/packages/server/openapi.yaml
+            - location: ./openapi.yaml
         overlays:
             - location: .speakeasy/code-samples.yaml
         output: .speakeasy/out.openapi.yaml
